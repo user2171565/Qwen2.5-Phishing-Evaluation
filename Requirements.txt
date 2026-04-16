@@ -1,0 +1,9 @@
+transformers
+accelerate
+bitsandbytes
+detoxify
+textblob
+pandas
+matplotlib
+seaborn
+tqdm
